@@ -18,7 +18,7 @@
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item"><a class="nav-link py-1" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link py-1" href="#team">Features</a></li>
-                    <li class="nav-item"><a class="nav-link py-1" href="#features">Masukkan Nama</a></li>
+                    <li class="nav-item"><a class="nav-link py-1" href="#features">Aweria & Sulis</a></li>
                     <li class="nav-item"><a class="nav-link py-1 disabled" href="#team">Masukkan NIM</a></li>
                 </ul>
             </div>
