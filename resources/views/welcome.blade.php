@@ -19,7 +19,7 @@
                     <li class="nav-item"><a class="nav-link py-1" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link py-1" href="#team">Features</a></li>
                     <li class="nav-item"><a class="nav-link py-1" href="#features">Aweria & Sulis</a></li>
-                    <li class="nav-item"><a class="nav-link py-1 disabled" href="#team">Masukkan NIM</a></li>
+                    <li class="nav-item"><a class="nav-link py-1 disabled" href="#team">24010410003 & 24010410004</a></li>
                 </ul>
             </div>
         </div>
@@ -98,7 +98,8 @@
     </main>
 
     <footer class="container mt-auto pt-4 text-center text-secondary small">
-        <nav class="d-flex flex-wrap justify-content-center gap-3 mb-3" aria-label="Navigasi footer">
+        <nav class="d-flex flex-wrap justify-content-center gap-3 mb-3" a
+        ria-label="Navigasi footer">
             <a class="link-secondary text-decoration-none" href="#home">Home</a>
             <a class="link-secondary text-decoration-none" href="#team">Features</a>
             <a class="link-secondary text-decoration-none" href="#team">Pricing</a>
