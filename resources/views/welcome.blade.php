@@ -106,7 +106,7 @@
             <a class="link-secondary text-decoration-none" href="#team">FAQs</a>
             <a class="link-secondary text-decoration-none" href="#home">About</a>
         </nav>
-        <p class="border-top py-3 mb-0">© {{ now()->year }} Dibuat sejujurnya oleh {{ $master->name }} dan tim. Tanpa mencontek dari tim lain.</p>
+        <p class="border-top py-3 mb-0">© {{ now()->year }} Dibuat sejujurnya oleh Aweria dan Sulis. Tanpa mencontek dari tim lain.</p>
     </footer>
 
     <div
